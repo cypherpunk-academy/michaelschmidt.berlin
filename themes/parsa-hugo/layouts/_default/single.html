@@ -110,6 +110,9 @@
                         {{ $current := now }} {{ $storyLink := printf
                         "../../story/%s-%d" .Params.Type .Params.Weight }}
                         <a href="{{ $storyLink }}">
+                            {{ if eq .Params.Weight 1 }}
+                            <span class="story-start-hint">Hier klicken für den Anfang</span>
+                            {{ end }}
                             <img
                                 class="card-img rounded-0 img-fluid w-100"
                                 src="{{.Params.Image | absURL}}"

@@ -959,6 +959,15 @@ audio::-webkit-media-controls-enclosure {
     margin-bottom: 50px;
 }
 
+.story-list a .story-start-hint,
+.story-list a:hover .story-start-hint {
+    display: block;
+    color: #c00;
+    font-size: 0.8rem;
+    line-height: 1.2;
+    margin-bottom: 0.4rem;
+}
+
 .sophia p {
     font-family: Simonetta, serif;
     font-size: 2em;
