@@ -968,6 +968,18 @@ audio::-webkit-media-controls-enclosure {
     margin-bottom: 0.4rem;
 }
 
+.story-chapter.section {
+    padding-top: 1.5rem;
+}
+
+.story-chapter-image {
+    display: block;
+    width: 160px;
+    max-width: 42vw;
+    height: auto;
+    margin-bottom: 0.75rem;
+}
+
 .sophia p {
     font-family: Simonetta, serif;
     font-size: 2em;

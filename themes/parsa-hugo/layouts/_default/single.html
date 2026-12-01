@@ -64,15 +64,15 @@
 
 <!-- regular page -->
 {{ else if eq .Section "story" }}
-<section class="section">
+<section class="section story-chapter">
     <div class="container">
         <div class="row">
             <div class="col-lg-12">
-                <h2 class="mb-4">{{.Title }}</h2>
+                <h2 class="mb-3">{{.Title }}</h2>
                 {{with .Params.image}}<img
                     src="{{. | absURL }}"
                     alt="{{site.Params.author}}"
-                    class="img-fluid w-100 mb-4"
+                    class="story-chapter-image"
                 />{{end}}
                 <div class="sophia content">{{ .Content }}</div>
                 {{ $filePath := printf "%s-%d" .Params.Type .Params.Next }} {{
@@ -114,7 +114,7 @@
                             <span class="story-start-hint">Hier klicken für den Anfang</span>
                             {{ end }}
                             <img
-                                class="card-img rounded-0 img-fluid w-100"
+                                class="card-img rounded-0 story-chapter-image"
                                 src="{{.Params.Image | absURL}}"
                                 alt="post-thumb"
                             />
