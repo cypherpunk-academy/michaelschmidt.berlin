@@ -68,6 +68,7 @@
     <div class="container">
         <div class="row">
             <div class="col-lg-12">
+                <p class="story-chapter-date">{{ .Date.Day }}. Dezember {{ .Date.Year }}</p>
                 {{with .Params.image}}<img
                     src="{{. | absURL }}"
                     alt="{{site.Params.author}}"

@@ -972,6 +972,11 @@ audio::-webkit-media-controls-enclosure {
     padding-top: 1.5rem;
 }
 
+.story-chapter-date {
+    margin-bottom: 0.45rem;
+    font-size: 1.15rem;
+}
+
 .story-chapter-image {
     display: block;
     width: 160px;
