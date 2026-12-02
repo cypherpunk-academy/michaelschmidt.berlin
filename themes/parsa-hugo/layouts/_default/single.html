@@ -109,7 +109,7 @@
                     <div class="col-lg-3 col-sm-6 mb-2 mb-lg-0 px-1">
                         {{ $current := now }} {{ $storyLink := printf
                         "../../story/%s-%d" .Params.Type .Params.Weight }}
-                        <a href="{{ $storyLink }}">
+                        <a class="story-thumb" href="{{ $storyLink }}">
                             {{ if eq .Params.Weight 1 }}
                             <span class="story-start-hint">Hier klicken für den Anfang</span>
                             {{ end }}

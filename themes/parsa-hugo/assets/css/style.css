@@ -959,13 +959,23 @@ audio::-webkit-media-controls-enclosure {
     margin-bottom: 50px;
 }
 
+.story-list a.story-thumb {
+    position: relative;
+    display: inline-block;
+}
+
 .story-list a .story-start-hint,
 .story-list a:hover .story-start-hint {
+    position: absolute;
+    left: 0;
+    bottom: 100%;
     display: block;
+    width: max-content;
+    max-width: 12rem;
     color: #c00;
     font-size: 0.8rem;
     line-height: 1.2;
-    margin-bottom: 0.4rem;
+    margin-bottom: 0.35rem;
 }
 
 .story-chapter.section {
