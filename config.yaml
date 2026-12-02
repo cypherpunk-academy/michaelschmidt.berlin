@@ -1,5 +1,6 @@
 baseurl: 'https://michaelschmidt.berlin'
 languageCode: de-DE
+timeZone: Europe/Berlin
 title: Allgemeine Gedankenfehler - Herausforderungen auf dem Weg zur Freiheit
 theme: parsa-hugo
 summaryLength: '10'

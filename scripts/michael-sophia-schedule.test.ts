@@ -31,18 +31,23 @@ for (const nowIso of [
         const day = String(i + 1).padStart(2, '0');
         assert.strictEqual(
             date.toISOString(),
-            `${SEASON_YEAR}-12-${day}T05:00:00.000Z`,
+            new Date(`${SEASON_YEAR}-12-${day}T00:00:00+01:00`).toISOString(),
             `Folge ${i + 1} am ${nowIso}`
         );
-        assert.strictEqual(expirydate.toISOString(), '2027-01-07T05:00:00.000Z');
+        assert.strictEqual(
+            expirydate.toISOString(),
+            new Date('2027-01-07T00:00:00+01:00').toISOString()
+        );
         dates.add(date.toISOString());
     }
     assert.strictEqual(dates.size, CHAPTERS, 'jede Folge hat einen eigenen Tag');
 }
 
 assert.strictEqual(publishedCount(new Date('2026-11-30T22:00:00+01:00')), 0);
-assert.strictEqual(publishedCount(new Date('2026-12-01T05:30:00+01:00')), 0);
+assert.strictEqual(publishedCount(new Date('2026-12-01T05:30:00+01:00')), 1);
 assert.strictEqual(publishedCount(new Date('2026-12-01T06:30:00+01:00')), 1);
+assert.strictEqual(publishedCount(new Date('2026-12-02T00:19:00+01:00')), 2);
+assert.strictEqual(publishedCount(new Date('2026-12-03T00:19:00+01:00')), 3);
 assert.strictEqual(publishedCount(new Date('2026-12-02T06:30:00+01:00')), 2);
 assert.strictEqual(publishedCount(new Date('2026-12-15T12:00:00+01:00')), 15);
 assert.strictEqual(publishedCount(new Date('2026-12-28T08:00:00+01:00')), 28);

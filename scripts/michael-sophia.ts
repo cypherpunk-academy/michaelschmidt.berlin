@@ -6,7 +6,7 @@ import fs from 'fs';
 import path from 'path';
 
 const timeZone = 'Europe/Berlin';
-const PUBLISH_HOUR = 6;
+const PUBLISH_HOUR = 0;
 const CHAPTERS_IN_PREVIEW = 0;
 const PREVIEW_DATE = '11-12';
 const IMAGE_PATH = 'images/sophia/chapter';
@@ -53,7 +53,7 @@ const berlinDateTime = (year: number, monthDay: string): Date =>
         timeZone
     );
 
-/** One calendar day per episode, 06:00 Europe/Berlin, independent of the machine timezone. */
+/** One calendar day per episode, from 00:00 Europe/Berlin, so a delayed scheduler run still includes that day. */
 export const chapterWindow = (
     index: number,
     now: Date
