@@ -5,9 +5,16 @@ on:
         branches:
             - main # Set a branch to deploy
     pull_request:
+    workflow_dispatch:
     schedule:
-        - cron: '0 5 1-28 12 *' # Every day at 5am from December 1st to 28st
-        - cron: '0 12 7 1 *' # At noon on every 7th of January
+        # Hugo omits an episode until a build runs after its date (midnight
+        # Europe/Berlin). A single minute-0 cron is the busiest moment on
+        # GitHub Actions and was starting hours late, or not in the morning
+        # at all, so that day's episode stayed unpublished.
+        - cron: '17 0,6,9,13 1-28 12 *'
+          timezone: 'Europe/Berlin'
+        - cron: '17 0,12 7 1 *'
+          timezone: 'Europe/Berlin'
 
 jobs:
     deploy:
