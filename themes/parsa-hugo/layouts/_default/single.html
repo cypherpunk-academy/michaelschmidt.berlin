@@ -106,7 +106,7 @@
                 <div class="story-list">
                     {{ range (sort (where site.RegularPages "Type" "sophia")
                     "Weight" "desc") }}
-                    <div class="col-lg-3 col-sm-6 mb-2 mb-lg-0 px-1">
+                    <div class="story-card">
                         {{ $current := now }} {{ $storyLink := printf
                         "../../story/%s-%d" .Params.Type .Params.Weight }}
                         <a class="story-thumb" href="{{ $storyLink }}">
