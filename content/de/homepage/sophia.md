@@ -1,5 +1,6 @@
 ---
 title: Sophia* und Josef
+draft: true
 date: 2023-03-28
 description: Die Weihnachtsgeschichte, neu erzählt
 type: featured

@@ -96,10 +96,6 @@ languages:
                 - name: "\U0001F3E0"
                   url: de
                 - parent: "\U0001F3E0"
-                  name: Sophia
-                  url: de/homepage/sophia/
-                  weight: 1
-                - parent: "\U0001F3E0"
                   name: Kriegstagebuch Ortwin Keller
                   url: de/homepage/kriegstagebuch-ortwin-keller/
                   weight: 2
